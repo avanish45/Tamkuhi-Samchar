@@ -1,0 +1,16 @@
+{
+  "name": "tamkuhi-autobot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Auto-ingests Kushinagar/Purvanchal news from RSS and creates DRAFT posts on tamkuhisamachar.com via WordPress REST API.",
+  "scripts": {
+    "run:dry": "node src/run.js --dry",
+    "run:live": "node src/run.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "rss-parser": "3.13.0"
+  },
+  "engines": { "node": ">=20" }
+}
